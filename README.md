@@ -53,7 +53,7 @@ It helps healthcare professionals identify high-risk patients and support better
 ![Home Dashboard](home.png)
 
 ### 2. Patient Form and Menu
-![Patient Form and Menu](%20form%20and%20menu%20bar.png)
+![Patient Form and Menu](form%20and%20menu%20bar.png)
 
 ### 3. Prediction Result
 ![Prediction Result](result.png)
