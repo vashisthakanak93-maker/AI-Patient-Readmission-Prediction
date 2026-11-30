@@ -67,28 +67,6 @@ It helps healthcare professionals identify high-risk patients and support better
 ### 5. Patient History
 ![Patient History](./History.png)
 
----
-
-## 🛠️ Technologies Used
-
-- Python
-- Flask
-- MySQL
-- Machine Learning
-- Power BI
-
-## 🎯 Project Objective
-
-The objective of this project is to predict patient readmission risk using machine learning and provide a web interface to manage patient information, search patient records, and view prediction history.
-
-## ✨ Key Features
-
-- Patient data entry
-- AI-based readmission risk prediction
-- Patient search functionality
-- Patient history tracking
-- MySQL database integration
-- Power BI dashboard for data visualization
 
 
 ## Project Objective
