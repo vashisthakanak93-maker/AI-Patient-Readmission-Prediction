@@ -47,22 +47,48 @@ It helps healthcare professionals identify high-risk patients and support better
    python app.py
 
    
+
+
+
 ## 📸 Project Screenshots
 
 ### 1. Home Dashboard
-![Home Dashboard](home.png)
+![Home Dashboard](./Home.png)
 
 ### 2. Patient Form and Menu
-![Patient Form and Menu](form%20and%20menu%20bar.png)
+![Patient Form and Menu](./Form%20and%20Menu%20bar.png)
 
 ### 3. Prediction Result
-![Prediction Result](result.png)
+![Prediction Result](./Prediction.png)
 
 ### 4. Patient Search
-![Patient Search](search%20patient.png)
+![Patient Search](./search.png)
 
 ### 5. Patient History
-![Patient History](prediction%20history.png)
+![Patient History](./History.png)
+
+---
+
+## 🛠️ Technologies Used
+
+- Python
+- Flask
+- MySQL
+- Machine Learning
+- Power BI
+
+## 🎯 Project Objective
+
+The objective of this project is to predict patient readmission risk using machine learning and provide a web interface to manage patient information, search patient records, and view prediction history.
+
+## ✨ Key Features
+
+- Patient data entry
+- AI-based readmission risk prediction
+- Patient search functionality
+- Patient history tracking
+- MySQL database integration
+- Power BI dashboard for data visualization
 
 
 ## Project Objective
